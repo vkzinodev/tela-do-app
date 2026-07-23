@@ -22,89 +22,193 @@ class PerfilPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F3F0),
+      backgroundColor: Colors.white,
 
       appBar: AppBar(
         backgroundColor: const Color(0xFF146C43),
         elevation: 0,
+        foregroundColor: Colors.white,
+        centerTitle: false,
 
-        leading: IconButton(
-          onPressed: () {},
-          icon: const Icon(Icons.arrow_back, color: Colors.white),
-        ),
+        leading: const Icon(Icons.arrow_back, color: Colors.white, size: 24),
 
         title: const Text(
           "Perfil",
-          style: TextStyle(color: Colors.white, fontSize: 20),
+          style: TextStyle(
+            color: Colors.white,
+            fontSize: 20,
+            fontWeight: FontWeight.w500,
+          ),
         ),
 
         actions: [
-          IconButton(
-            onPressed: () {},
-            icon: const Icon(Icons.menu, color: Colors.white),
+          Padding(
+            padding: const EdgeInsets.only(right: 16),
+            child: const Icon(Icons.menu, color: Colors.white, size: 24),
           ),
         ],
       ),
 
       body: Center(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const SizedBox(height: 60),
-            // FOTO DE PERFIL
-            GestureDetector(
-              child: CircleAvatar(
-                radius: 55,
-                backgroundImage: const AssetImage("assets/pg.jpeg"),
-                backgroundColor: Colors.white,
+            Container(
+              width: 96,
+              height: 96,
+              decoration: const BoxDecoration(
+                shape: BoxShape.circle,
+                color: Color(0xFFE8F5E9),
+              ),
+              child: const Icon(
+                Icons.person,
+                size: 32,
+                color: Color(0xFF146C43),
               ),
             ),
 
-            const SizedBox(height: 15),
-            // Nome
-            Container(width: 170, height: 25, color: Colors.transparent),
+            const SizedBox(height: 12),
+            // NOME
+            const Text(
+              "Kauã Rodrigo",
+              style: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.bold,
+                color: Colors.black87,
+              ),
+            ),
 
-            const SizedBox(height: 5),
-            Text("Luiz Gustavo"),
+            const SizedBox(height: 4),
+            // CARGO
+            const Text(
+              "Desenvolvedor Flutter",
+              style: TextStyle(
+                fontSize: 14,
+                color: Color(0xFF757575), // grey.shade600
+              ),
+            ),
 
-            // Cargo
-            Container(width: 140, height: 18, color: Colors.transparent),
-
-            const SizedBox(height: 30),
+            const SizedBox(height: 20),
 
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
+                // CARD 1 - POSTS
                 Container(
                   width: 92,
-                  height: 92,
+                  padding: const EdgeInsets.symmetric(vertical: 12),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    border: Border.all(
+                      color: const Color(0xFFE0E0E0),
+                    ), // grey.shade300
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child: Column(
+                    mainAxisSize:
+                        MainAxisSize.min, // Adicionado conforme especificação
+                    children: [
+                      const Icon(
+                        Icons.article,
+                        color: Color(0xFF146C43),
+                        size: 24, // Tamanho corrigido para 24
+                      ),
+                      const SizedBox(height: 4), // Espaçamento corrigido
+                      const Text(
+                        "12",
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black87,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      const Text(
+                        "Posts",
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Color(0xFF757575), // grey.shade600
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+
+                const SizedBox(width: 12), // Espaçamento entre cards
+                // CARD 2 - SEGUIDORES
+                Container(
+                  width: 92,
+                  padding: const EdgeInsets.symmetric(vertical: 12),
                   decoration: BoxDecoration(
                     color: Colors.white,
                     border: Border.all(color: const Color(0xFFE0E0E0)),
                     borderRadius: BorderRadius.circular(8),
                   ),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(
+                        Icons.people,
+                        color: Color(0xFF146C43),
+                        size: 24,
+                      ),
+                      const SizedBox(height: 4),
+                      const Text(
+                        "120",
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black87,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      const Text(
+                        "Seguidores",
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Color(0xFF757575),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
 
-                const SizedBox(width: 12),
-
+                const SizedBox(width: 12), // Espaçamento entre cards
+                // CARD 3 - CURTIDAS
                 Container(
                   width: 92,
-                  height: 92,
+                  padding: const EdgeInsets.symmetric(vertical: 12),
                   decoration: BoxDecoration(
                     color: Colors.white,
                     border: Border.all(color: const Color(0xFFE0E0E0)),
                     borderRadius: BorderRadius.circular(8),
                   ),
-                ),
-
-                const SizedBox(width: 12),
-
-                Container(
-                  width: 92,
-                  height: 92,
-                  decoration: BoxDecoration(
-                    color: Colors.white,
-                    border: Border.all(color: const Color(0xFFE0E0E0)),
-                    borderRadius: BorderRadius.circular(8),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(
+                        Icons.favorite,
+                        color: Color(0xFF146C43),
+                        size: 24,
+                      ),
+                      const SizedBox(height: 4),
+                      const Text(
+                        "85",
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black87,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      const Text(
+                        "Curtidas",
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Color(0xFF757575),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ],
