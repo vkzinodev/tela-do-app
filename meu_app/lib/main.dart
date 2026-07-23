@@ -68,7 +68,7 @@ class PerfilPage extends StatelessWidget {
             ),
 
             const SizedBox(height: 12),
-            // NOME
+            
             const Text(
               "Kauã Rodrigo",
               style: TextStyle(
@@ -79,12 +79,12 @@ class PerfilPage extends StatelessWidget {
             ),
 
             const SizedBox(height: 4),
-            // CARGO
+            
             const Text(
               "Desenvolvedor Flutter",
               style: TextStyle(
                 fontSize: 14,
-                color: Color(0xFF757575), // grey.shade600
+                color: Color(0xFF757575), 
               ),
             ),
 
@@ -93,7 +93,7 @@ class PerfilPage extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                // CARD 1 - POSTS
+              
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
@@ -101,19 +101,19 @@ class PerfilPage extends StatelessWidget {
                     color: Colors.white,
                     border: Border.all(
                       color: const Color(0xFFE0E0E0),
-                    ), // grey.shade300
+                    ),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Column(
                     mainAxisSize:
-                        MainAxisSize.min, // Adicionado conforme especificação
+                        MainAxisSize.min, 
                     children: [
                       const Icon(
                         Icons.article,
                         color: Color(0xFF146C43),
-                        size: 24, // Tamanho corrigido para 24
+                        size: 24, 
                       ),
-                      const SizedBox(height: 4), // Espaçamento corrigido
+                      const SizedBox(height: 4), 
                       const Text(
                         "12",
                         style: TextStyle(
@@ -127,15 +127,15 @@ class PerfilPage extends StatelessWidget {
                         "Posts",
                         style: TextStyle(
                           fontSize: 12,
-                          color: Color(0xFF757575), // grey.shade600
+                          color: Color(0xFF757575),
                         ),
                       ),
                     ],
                   ),
                 ),
 
-                const SizedBox(width: 12), // Espaçamento entre cards
-                // CARD 2 - SEGUIDORES
+                const SizedBox(width: 12),
+                
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
@@ -173,8 +173,8 @@ class PerfilPage extends StatelessWidget {
                   ),
                 ),
 
-                const SizedBox(width: 12), // Espaçamento entre cards
-                // CARD 3 - CURTIDAS
+                const SizedBox(width: 12),
+                
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
