@@ -68,7 +68,7 @@ class PerfilPage extends StatelessWidget {
             ),
 
             const SizedBox(height: 12),
-            
+
             const Text(
               "Kauã Rodrigo",
               style: TextStyle(
@@ -79,13 +79,10 @@ class PerfilPage extends StatelessWidget {
             ),
 
             const SizedBox(height: 4),
-       
+
             const Text(
               "Desenvolvedor Flutter",
-              style: TextStyle(
-                fontSize: 14,
-                color: Color(0xFF757575), 
-              ),
+              style: TextStyle(fontSize: 14, color: Color(0xFF757575)),
             ),
 
             const SizedBox(height: 20),
@@ -93,20 +90,16 @@ class PerfilPage extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-               
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
                   decoration: BoxDecoration(
                     color: Colors.white,
-                    border: Border.all(
-                      color: const Color(0xFFE0E0E0),
-                   
+                    border: Border.all(color: const Color(0xFFE0E0E0)),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Column(
-                    mainAxisSize:
-                        MainAxisSize.min,
+                    mainAxisSize: MainAxisSize.min,
                     children: [
                       const Icon(
                         Icons.article,
@@ -135,7 +128,6 @@ class PerfilPage extends StatelessWidget {
                 ),
 
                 const SizedBox(width: 12),
-             
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
@@ -174,7 +166,7 @@ class PerfilPage extends StatelessWidget {
                 ),
 
                 const SizedBox(width: 12),
-                
+
                 Container(
                   width: 92,
                   padding: const EdgeInsets.symmetric(vertical: 12),
@@ -187,7 +179,7 @@ class PerfilPage extends StatelessWidget {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       const Icon(
-                        Icons.favorite,
+                        Icons.person_add,
                         color: Color(0xFF146C43),
                         size: 24,
                       ),
@@ -202,7 +194,7 @@ class PerfilPage extends StatelessWidget {
                       ),
                       const SizedBox(height: 2),
                       const Text(
-                        "Curtidas",
+                        "Seguindo",
                         style: TextStyle(
                           fontSize: 12,
                           color: Color(0xFF757575),
