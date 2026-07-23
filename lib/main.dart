@@ -52,10 +52,28 @@ class PerfilPage extends StatelessWidget {
             const SizedBox(height: 60),
             // FOTO DE PERFIL
             GestureDetector(
-              child: CircleAvatar(
-                radius: 55,
-                backgroundColor: Color(0xFFE8F5E9),
-                child: Icon(Icons.person, size: 60, color: Color(0xFF146C43)),
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  CircleAvatar(
+                    radius: 55,
+                    backgroundColor: const Color(0xFFE8F5E9),
+                    child: const Icon(
+                      Icons.person,
+                      size: 60,
+                      color: Color(0xFF146C43),
+                    ),
+                  ),
+
+                  ClipOval(
+                    child: Image.asset(
+                      'assets/imagens/foto.jpeg',
+                      width: 110,
+                      height: 110,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                ],
               ),
             ),
             const SizedBox(height: 12),
@@ -90,6 +108,7 @@ class PerfilPage extends StatelessWidget {
                     children: [
                       const Icon(
                         Icons.article,
+
                         color: Color(0xFF146C43),
                         size: 28,
                       ),
